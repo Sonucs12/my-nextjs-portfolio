@@ -7,10 +7,26 @@ import MotionWrapper from "../animations/MotionWrapper";
 
 function AboutMe({ heading }) {
   const sections = {
-    about: { number: "01", title: "About", path: "/about" },
-    experience: { number: "02", title: "Experience", path: "/experience" },
-    internship: { number: "03", title: "Internship", path: "/internship" },
-    education: { number: "04", title: "Education", path: "/education" },
+    about: {
+      number: "01",
+      title: "About",
+      path: "/about",
+    },
+    education: {
+      number: "01",
+      title: "Education",
+      path: "/education",
+    },
+    experience: {
+      number: "02",
+      title: "Experience",
+      path: "/experience",
+    },
+    internship: {
+      number: "03",
+      title: "Internship",
+      path: "/internship",
+    },
   };
 
   return (

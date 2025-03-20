@@ -1,4 +1,4 @@
-const SectionCard = ({ data }) => {
+const AboutSectionContainer = ({ data }) => {
     return (
       <div className="relative flex flex-col">
         <span className="text-[7rem] text-gray-500 opacity-30 font-bold absolute top-0 left-0">
@@ -12,5 +12,5 @@ const SectionCard = ({ data }) => {
     );
   };
   
-  export default SectionCard;
+  export default AboutSectionContainer;
   

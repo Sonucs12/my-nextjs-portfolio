@@ -10,7 +10,6 @@ import { MdOutlineMarkEmailRead } from "react-icons/md";
 import contactAnimation from "../animations/contact-animation.json";
 import HeadingAnimation from "../animations/HeadingAnimation";
 
-// Lazy-load Lottie to optimize performance
 const LottieAnimation = dynamic(() => import("lottie-react"), { ssr: false });
 
 function ContactSection({ heading }) {

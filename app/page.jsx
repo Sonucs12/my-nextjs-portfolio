@@ -8,6 +8,7 @@ import ContactSection from "./sections/ContactSection";
 import AboutMe from "./sections/AboutSection";
 import ServiceSection from "./sections/ServiceSection";
 import Footer from "./sections/Footer";
+import ResumeButton from "./common/ResumeButton";
 
 
 
@@ -52,7 +53,7 @@ export default function HomePage() {
         <ServiceSection />
          <ContactSection />
        <Footer />
-        {/* <ResumePopup /> */}
+     <ResumeButton></ResumeButton>
       
       </main>
     </>
