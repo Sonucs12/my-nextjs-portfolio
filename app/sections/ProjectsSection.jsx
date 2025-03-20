@@ -17,7 +17,7 @@ import ProjectContainer from "../common/ProjectContainer";
 import SectionHeader from "../common/SectionHeader";
 import { motion, AnimatePresence } from "motion/react";
 
-import HeadingAnimation from "../animations/headingAnimation";
+import HeadingAnimation from "../animations/HeadingAnimation";
 
 const techIcons = {
   HTML: SiHtml5,

@@ -8,7 +8,7 @@ import { FaMapMarkerAlt } from "react-icons/fa";
 import { MdOutlineMarkEmailRead } from "react-icons/md";
 import Lottie from "lottie-react";
 import contactAnimation from "../animations/contact-animation.json";
-import HeadingAnimation from "../animations/headingAnimation";
+import HeadingAnimation from "../animations/HeadingAnimation";
 
 // Lazy-load Lottie to optimize performance
 const LottieAnimation = dynamic(() => import("lottie-react"), { ssr: false });

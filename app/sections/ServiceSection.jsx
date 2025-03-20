@@ -7,7 +7,7 @@ import { collection, getDocs } from "firebase/firestore";
 import { motion } from "framer-motion";
 import { FaCode, FaPaintBrush, FaSearch } from "react-icons/fa";
 import { Star } from "lucide-react";
-import HeadingAnimation from "../animations/headingAnimation";
+import HeadingAnimation from "../animations/HeadingAnimation";
 
 const SERVICES = [
   {
