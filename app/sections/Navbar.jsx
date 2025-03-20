@@ -47,7 +47,7 @@ const Header = ({ menuItems, logoDetails }) => {
         <ScrollLink
           to={logoDetails.to}
           smooth={true}
-          offset={-80}
+          offset={-100}
           duration={500}
           className="inline-flex items-center space-x-2 cursor-pointer"
         >
