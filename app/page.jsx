@@ -8,7 +8,7 @@ import ContactSection from "./sections/ContactSection";
 import AboutMe from "./sections/AboutSection";
 import ServiceSection from "./sections/ServiceSection";
 import Footer from "./sections/Footer";
-import ResumePopup from "./common/ResumeButton";
+
 
 
 const heading = {
