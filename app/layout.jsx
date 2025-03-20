@@ -11,7 +11,7 @@ export const metadata = {
     canonical: "https://sonu-portfolio-webdev.vercel.app/",
   },
   icons: {
-    icon: "/fevicon.png",
+    icon: "/logoicon.png",
   },
   openGraph: {
     title: "Sonu Kumar - Web Developer Portfolio",

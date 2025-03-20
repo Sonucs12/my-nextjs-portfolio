@@ -35,7 +35,7 @@ const menuItems = [
 
 const logoDetails = {
   logoName: "Sonu",
-  logoIcon: "/android-chrome-512x512.png",
+  logoIcon: "/logoicon.png",
   to: "/",
 };
 
