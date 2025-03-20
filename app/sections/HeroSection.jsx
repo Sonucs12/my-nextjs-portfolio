@@ -10,8 +10,14 @@ import Image from "next/image";
 function HeroSection() {
   const heroicons = [
     { icon: <FaGithub />, href: "https://github.com/Sonucs12" },
-    { icon: <FaLinkedin />, href: "https://www.linkedin.com/in/sonu-kumar-15b6b3239/" },
-    { icon: <FaWhatsapp />, href: "https://api.whatsapp.com/send?phone=7520382724" },
+    {
+      icon: <FaLinkedin />,
+      href: "https://www.linkedin.com/in/sonu-kumar-15b6b3239/",
+    },
+    {
+      icon: <FaWhatsapp />,
+      href: "https://api.whatsapp.com/send?phone=7520382724",
+    },
   ];
 
   return (
@@ -26,13 +32,17 @@ function HeroSection() {
           initial={{ scale: 0.9, opacity: 0 }}
           whileInView={{ scale: 1, opacity: 1 }}
           transition={{ duration: 0.3, ease: "easeOut", delay: 0.4 }}
-          viewport={{ once: true, amount: 0.3 }} // ✅ Optimized
+          viewport={{ once: true, amount: 0.3 }}
         >
-          <div className="flex w-[16rem] items-center justify-center 
+          <div
+            className="flex w-[16rem] items-center justify-center 
                           backdrop-blur-md bg-blue-700/10 border border-white/20 
-                          dark:text-gray-300 text-gray-800 px-4 py-2 rounded-full shadow-lg space-x-2">
+                          dark:text-gray-300 text-gray-800 px-4 py-2 rounded-full shadow-lg space-x-2"
+          >
             <MdRocketLaunch className="dark:text-green-400 text-green-600 text-lg" />
-            <span className="text-sm md:text-md font-medium">A Frontend Web Developer</span>
+            <span className="text-sm md:text-md font-medium">
+              A Frontend Web Developer
+            </span>
           </div>
 
           <h1 className="text-4xl font-bold leading-tight text-gray-900 dark:text-white md:text-5xl lg:text-6xl">
@@ -43,7 +53,8 @@ function HeroSection() {
           </h1>
 
           <p className="max-w-xl md:text-lg text-sm text-gray-600 dark:text-gray-300">
-            Frontend Developer specializing in building modern web experiences with React, JavaScript, and Tailwind CSS
+            Frontend Developer specializing in building modern web experiences
+            with React, JavaScript, and Tailwind CSS
           </p>
 
           <SocialsIcons icons={heroicons} />
@@ -82,9 +93,9 @@ function HeroSection() {
           viewport={{ once: true, amount: 0.3 }}
         >
           <Image
-            src="/blur_edges (2).png"
+            src="/my_pic.png"
             alt="Hero"
-            width={500} // ✅ Optimized for Next.js
+            width={500}
             height={500}
             className="h-full w-full object-cover"
           />

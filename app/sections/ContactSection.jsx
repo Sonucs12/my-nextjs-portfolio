@@ -6,7 +6,7 @@ import ContactInfo from "../common/ContactInfo";
 import { IoMdMail } from "react-icons/io";
 import { FaMapMarkerAlt } from "react-icons/fa";
 import { MdOutlineMarkEmailRead } from "react-icons/md";
-import Lottie from "lottie-react";
+
 import contactAnimation from "../animations/contact-animation.json";
 import HeadingAnimation from "../animations/HeadingAnimation";
 

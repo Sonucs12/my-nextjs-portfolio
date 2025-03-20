@@ -1,4 +1,4 @@
-"use client"; // Ensures this runs only on the client in Next.js
+"use client"; 
 
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
@@ -6,10 +6,9 @@ import { FaDesktop, FaSun, FaMoon } from "react-icons/fa";
 
 const ThemeSwitcher = () => {
   const [theme, setTheme] = useState("system");
-  const [mounted, setMounted] = useState(false); // Ensure client-side rendering
-
+  const [mounted, setMounted] = useState(false); 
   useEffect(() => {
-    setMounted(true); // Avoid SSR issues
+    setMounted(true);
 
     const savedTheme = localStorage.getItem("theme");
     if (savedTheme) {
@@ -18,7 +17,7 @@ const ThemeSwitcher = () => {
   }, []);
 
   useEffect(() => {
-    if (!mounted) return; // Prevent execution on the server
+    if (!mounted) return;
 
     const html = document.documentElement;
 
@@ -54,7 +53,7 @@ const ThemeSwitcher = () => {
       className="flex items-center justify-center p-1.5 rounded-full text-gray-950 dark:text-white 
                  bg-gray-300 dark:bg-gray-800 dark:border-gray-500 border-2 transition-all duration-400 cursor-pointer"
     >
-      {mounted && ( // Ensures no hydration mismatch in Next.js
+      {mounted && ( 
         <motion.div
           key={theme} 
           initial={{ opacity: 0, y: -10 }}
