@@ -25,18 +25,18 @@ const heading = {
 };
 
 const menuItems = [
-  { label: "Home", to: "/" },
-  { label: "About", to: "/about" },
-  { label: "Skills", to: "/skills" },
-  { label: "Projects", to: "/projects" },
-  { label: "Service", to: "/service" },
-  { label: "Contact", to: "/contact" },
+  { label: "Home", to: "home" },
+  { label: "About", to: "about" },
+  { label: "Skills", to: "skills" },
+  { label: "Projects", to: "projects" },
+  { label: "Service", to: "service" },
+  { label: "Contact", to: "contact" },
 ];
 
 const logoDetails = {
   logoName: "Sonu",
   logoIcon: "/logoicon.png",
-  to: "/",
+  to: "home",
 };
 
 export default function HomePage() {
@@ -44,7 +44,7 @@ export default function HomePage() {
     <>
      
 
-      <main className="transition-all duration-500 bg-white dark:bg-gray-900">
+      <main id ="home" className="transition-all duration-500 bg-white dark:bg-gray-900">
         <Header menuItems={menuItems} logoDetails={logoDetails} />
         <HeroSection />
         <AboutMe heading={heading.about} />
