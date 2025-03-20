@@ -1,4 +1,4 @@
-import Head from "next/head";
+
 import Header from "./sections/Navbar";
 
 import HeroSection from "./sections/HeroSection";
@@ -41,10 +41,7 @@ const logoDetails = {
 export default function HomePage() {
   return (
     <>
-      <Head>
-        <title>Portfolio</title>
-        <meta name="description" content="My personal portfolio website" />
-      </Head>
+     
 
       <main className="transition-all duration-500 bg-white dark:bg-gray-900">
         <Header menuItems={menuItems} logoDetails={logoDetails} />
