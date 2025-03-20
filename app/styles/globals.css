@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -16,9 +15,9 @@ body {
   scrollbar-gutter: stable;
   overflow-x: hidden;
   user-select: none;
-  -webkit-user-select: none; 
-  -moz-user-select: none; 
-  -ms-user-select: none; 
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
 }
 
 input:-webkit-autofill,

@@ -1,11 +1,20 @@
 import "./styles/globals.css";
+import { Poppins } from "next/font/google";
+
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"], // Adjust as needed
+  variable: "--font-poppins",
+});
 export const metadata = {
   title: "Sonu Kumar - Web Developer | Portfolio",
   description:
     "Front-End Developer specializing in React.js, Next.js, and Tailwind CSS. Passionate about building modern, responsive, and high-performance web applications. Open to job opportunities in front-end development.",
   keywords:
     "Front-End Developer, React Developer, Next.js Developer, Tailwind CSS, JavaScript Developer, Web Developer, UI Developer, Modern Web Design, Responsive Design, Frontend Engineer, Hire Front-End Developer",
-  authors: [{ name: "Your Name", url: "https://sonu-portfolio-webdev.vercel.app/" }],
+  authors: [
+    { name: "Your Name", url: "https://sonu-portfolio-webdev.vercel.app/" },
+  ],
   robots: "index, follow",
   alternates: {
     canonical: "https://sonu-portfolio-webdev.vercel.app/",
