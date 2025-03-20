@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+ul {
+  list-style-type: disc;
+}
+
+ul li::marker {
+  color: purple;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  scrollbar-gutter: stable;
+  overflow-x: hidden;
+  user-select: none;
+  -webkit-user-select: none; 
+  -moz-user-select: none; 
+  -ms-user-select: none; 
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  background-color: transparent !important;
+  color: white !important;
+  -webkit-text-fill-color: white !important;
+  -webkit-box-shadow: 0 0 0px 1000px transparent inset !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+::-webkit-scrollbar-track {
+  background: black;
+}
+::-webkit-scrollbar {
+  width: 4px;
+  height: 3px;
+}
+::-webkit-scrollbar-thumb {
+  background: purple;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4b1b35;
+  cursor: pointer;
+}
+
+.container-scroll::-webkit-scrollbar,
+iframe body::-webkit-scrollbar {
+  display: none;
+}
+
+.category-cont::-webkit-scrollbar {
+  display: none;
+}
