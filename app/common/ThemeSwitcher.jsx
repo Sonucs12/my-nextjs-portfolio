@@ -5,13 +5,20 @@ import { motion } from "framer-motion";
 import { FaDesktop, FaSun, FaMoon } from "react-icons/fa";
 
 const ThemeSwitcher = () => {
-  const [theme, setTheme] = useState("system");
+  const [theme, setTheme] = useState(() => {
+    // Default to "dark" if no saved preference
+    if (typeof window !== "undefined") {
+      return localStorage.getItem("theme") || "dark";
+    }
+    return "dark"; // Ensure SSR default
+  });
+
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
     setMounted(true); // Ensure component is mounted before accessing browser APIs
 
-    const savedTheme = localStorage.getItem("theme") || "system";
+    const savedTheme = localStorage.getItem("theme") || "dark"; // Default to dark
     setTheme(savedTheme);
   }, []);
 
