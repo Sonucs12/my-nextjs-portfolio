@@ -1,7 +1,7 @@
 "use client";
 
 import GoBackButton from "../common/GoBackButton";
-import HeadingAnimation from "../animations/headingAnimation";
+import HeadingAnimation from "../animations/HeadingAnimation";
 
 function PageHeading({ PageTitle }) {
   return (
