@@ -1,4 +1,4 @@
-"use client"; // ✅ Use if running in Next.js App Router (pages in `app/`)
+"use client";
 
 import { FaGithub, FaLinkedin, FaWhatsapp } from "react-icons/fa";
 import { motion } from "framer-motion";
@@ -45,7 +45,7 @@ function HeroSection() {
             </span>
           </div>
 
-          <h1 className="text-4xl font-bold leading-tight text-gray-900 dark:text-white md:text-5xl lg:text-6xl">
+          <h1 className="text-4xl font-extrabold leading-tight text-gray-900 dark:text-white md:text-5xl lg:text-6xl">
             Hi, I'm
             <span className="ml-3 bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent">
               Sonu
