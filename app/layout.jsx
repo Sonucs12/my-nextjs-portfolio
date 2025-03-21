@@ -1,9 +1,10 @@
+import ResumeButton from "./common/ResumeButton";
 import "./styles/globals.css";
 import { Poppins } from "next/font/google";
 
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"], // Adjust as needed
+  weight: ["300", "400", "500", "600", "700"],
   variable: "--font-poppins",
 });
 export const metadata = {
@@ -50,7 +51,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <ResumeButton></ResumeButton>
+        {children}</body>
     </html>
   );
 }

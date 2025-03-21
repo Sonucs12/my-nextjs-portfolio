@@ -8,46 +8,22 @@ function InternshipPage() {
     number: "03",
   };
 
-  const containerVariants = {
-    hidden: { opacity: 1 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.2,
-      },
-    },
-  };
-
-  const fadeInVariant = {
-    hidden: { opacity: 0, x: -10, y: 50 },
-    visible: { opacity: 1, x: 0, y: 0, transition: { duration: 1 } },
-  };
-
   const CalendarIcon = () => <FaCalendarAlt className="text-purple-600 mr-2" />;
 
   return (
     <div className="bg-gray-100 dark:bg-black transition-all duration-300 p-6">
       <PageHeading PageTitle={PageTitle} />
 
-      <motion.div
-        variants={containerVariants}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: false }}
-        className="max-w-3xl mx-auto mt-10"
-      >
-        <motion.p
-          variants={fadeInVariant}
-          className="mt-4 text-sm md:text-base text-gray-700 dark:text-gray-300 leading-relaxed"
-        >
+      <div className="max-w-3xl mx-auto mt-10">
+        <p className="mt-4 text-sm md:text-base text-gray-700 dark:text-gray-300 leading-relaxed">
           During my virtual internships, I gained hands-on experience in
           frontend development, working on real-world projects and enhancing my
           skills in modern web technologies, problem-solving, and collaborative
           development workflows.
-        </motion.p>
+        </p>
 
-        <motion.div variants={containerVariants} className="mt-6 space-y-6">
-          <motion.div variants={fadeInVariant} className="fade-in-up">
+        <div className="mt-6 space-y-6">
+          <div className="fade-in-up">
             <h3 className="text-base md:text-lg font-semibold text-gray-900 dark:text-white">
               Grappltech (Virtual Internship)
             </h3>
@@ -69,9 +45,9 @@ function InternshipPage() {
                 user engagement
               </li>
             </ul>
-          </motion.div>
+          </div>
 
-          <motion.div variants={fadeInVariant} className="fade-in-up">
+          <div className="fade-in-up">
             <h3 className="text-base md:text-lg font-semibold text-gray-900 dark:text-white">
               OctaNet Services (Project-Based)
             </h3>
@@ -92,9 +68,9 @@ function InternshipPage() {
                 validation
               </li>
             </ul>
-          </motion.div>
+          </div>
 
-          <motion.div variants={fadeInVariant} className="fade-in-up">
+          <div className="fade-in-up">
             <h3 className="text-base md:text-lg font-semibold text-gray-900 dark:text-white">
               Brainwave Matrix Solutions
             </h3>
@@ -113,9 +89,9 @@ function InternshipPage() {
                 Developed <strong>reusable UI components</strong> for team use
               </li>
             </ul>
-          </motion.div>
-        </motion.div>
-      </motion.div>
+          </div>
+        </div>
+      </div>
     </div>
   );
 }

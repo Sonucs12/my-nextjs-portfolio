@@ -1,8 +1,6 @@
-"use client"; 
-import { motion } from "framer-motion";
+"use client";
 import { FaYoutube } from "react-icons/fa";
 import PageHeading from "../common/AboutPageHeading";
-
 
 export default function Page() {
   const PageTitle = {
@@ -10,34 +8,12 @@ export default function Page() {
     number: "01",
   };
 
-  const containerVariants = {
-    hidden: { opacity: 1 },
-    visible: {
-      opacity: 1,
-      transition: { staggerChildren: 0.2 },
-    },
-  };
-
-  const fadeInVariant = {
-    hidden: { opacity: 0, x: -10, y: 50 },
-    visible: { opacity: 1, x: 0, y: 0, transition: { duration: 1 } },
-  };
-
   return (
     <div className="bg-gray-100 dark:bg-black transition-all duration-300 p-6 pb-10">
-    <PageHeading PageTitle={PageTitle} />
+      <PageHeading PageTitle={PageTitle} />
 
-      <motion.div
-        variants={containerVariants}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: false }}
-        className="max-w-3xl mx-auto mt-10"
-      >
-        <motion.p
-          variants={fadeInVariant}
-          className="mt-4 md:text-base text-sm text-gray-700 dark:text-gray-300 leading-relaxed"
-        >
+      <div className="max-w-3xl mx-auto mt-10">
+        <p className="mt-4 md:text-base text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
           Hi, I'm{" "}
           <span className="font-bold text-gray-900 dark:text-white">
             Sonu Kumar
@@ -51,12 +27,9 @@ export default function Page() {
             Content Creator
           </span>
           .
-        </motion.p>
+        </p>
 
-        <motion.p
-          variants={fadeInVariant}
-          className="mt-4 md:text-base text-sm text-gray-700 dark:text-gray-300 leading-relaxed"
-        >
+        <p className="mt-4 md:text-base text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
           I love coding, experimenting with{" "}
           <span className="font-bold text-gray-900 dark:text-white">
             CSS animations, JavaScript logic, and UI components
@@ -71,61 +44,44 @@ export default function Page() {
             YouTube channel (@codingsuno-g4l)
           </a>
           .
-        </motion.p>
+        </p>
 
-        <motion.p
-          variants={fadeInVariant}
-          className="mt-4 md:text-base text-sm text-gray-700 dark:text-gray-300 leading-relaxed"
-        >
+        <p className="mt-4 md:text-base text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
           Over the years, I have built multiple web projects that enhance user
           experience and make development easier. My goal is to create
           innovative solutions and share knowledge with the coding community.
-        </motion.p>
+        </p>
 
-        <motion.h2
-          variants={fadeInVariant}
-          className="mt-6 text-sm md:text-2xl font-bold text-gray-900 dark:text-white"
-        >
+        <h2 className="mt-6 text-sm md:text-2xl font-bold text-gray-900 dark:text-white">
           What I Do:
-        </motion.h2>
+        </h2>
 
-        <motion.ul className="mt-2 md:text-base text-sm text-gray-700 dark:text-gray-300 leading-relaxed list-disc list-inside">
+        <ul className="mt-2 md:text-base text-sm text-gray-700 dark:text-gray-300 leading-relaxed list-disc list-inside">
           {[
             "Frontend Development – React.js, Tailwind CSS, JavaScript, Bootstrap",
             "Web Projects – Code Typer, Portfolio, Resume Maker, UI Designs",
             "YouTube Tutorials – CSS Tricks, JavaScript Logic, Frontend Projects",
           ].map((item, index) => (
-            <motion.li key={index} variants={fadeInVariant}>
-              {item}
-            </motion.li>
+            <li key={index}>{item}</li>
           ))}
-        </motion.ul>
+        </ul>
 
-        <motion.p
-          variants={fadeInVariant}
-          className="mt-4 md:text-base text-sm text-gray-700 dark:text-gray-300 leading-relaxed"
-        >
+        <p className="mt-4 md:text-base text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
           I also enjoy collaborating with fellow developers and exploring new
           frontend technologies to enhance my skills. Learning is a never-ending
           journey, and I love sharing my experiences with the community.
-        </motion.p>
+        </p>
 
-        <motion.p
-          variants={fadeInVariant}
-          className="mt-6 md:text-base text-sm text-gray-700 dark:text-gray-300 leading-relaxed"
-        >
+        <p className="mt-6 md:text-base text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
           I'm always excited to learn and build{" "}
           <span className="font-bold text-gray-900 dark:text-white">
             new projects
           </span>{" "}
           that push my skills further.
-        </motion.p>
+        </p>
 
-        <motion.div
-          variants={fadeInVariant}
-          className="mt-10 flex flex-col items-center"
-        >
-          <FaYoutube className="text-red-600 dark:text-red-500 text-6xl md:text-7xl animate-pulse" />
+        <div className="mt-10 flex flex-col items-center">
+          <FaYoutube className="text-red-600 dark:text-red-500 text-6xl md:text-7xl" />
           <a
             href="https://youtube.com/@codingsuno-g4l?sub_confirmation=1"
             target="_blank"
@@ -134,8 +90,8 @@ export default function Page() {
           >
             Subscribe Now
           </a>
-        </motion.div>
-      </motion.div>
+        </div>
+      </div>
     </div>
   );
 }
