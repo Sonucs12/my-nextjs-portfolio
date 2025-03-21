@@ -1,11 +1,12 @@
 "use client";
 
 import { FaGithub, FaLinkedin, FaWhatsapp } from "react-icons/fa";
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
 import SocialsIcons from "../common/SocialIcons";
 import { Link } from "react-scroll";
 import { MdRocketLaunch } from "react-icons/md";
 import Image from "next/image";
+import { useRef } from "react";
 
 function HeroSection() {
   const heroicons = [
@@ -20,19 +21,24 @@ function HeroSection() {
     },
   ];
 
+  // Reference for scroll tracking
+  const sectionRef = useRef(null);
+  const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start end", "end start"] });
+
+  // Scaling effect based on scroll position
+  const scale = useTransform(scrollYProgress, [0, 1], [0.8,1]);
+
   return (
-    <section id="home" className="relative overflow-hidden">
+    <section id="home" className="relative overflow-hidden" ref={sectionRef}>
       <div
         className="bg-gradient-to-r from-green-100 via-yellow-100 to-blue-900 
                    dark:bg-gradient-to-r dark:from-gray-900 dark:via-black dark:to-blue-900 
                    flex h-full w-full items-center pl-5 md:pr-0 pr-5"
       >
+        {/* Hero Text Section */}
         <motion.div
           className="z-10 flex-1 space-y-6 md:space-y-8"
-          initial={{ scale: 0.9, opacity: 0 }}
-          whileInView={{ scale: 1, opacity: 1 }}
-          transition={{ duration: 0.3, ease: "easeOut", delay: 0.4 }}
-          viewport={{ once: true, amount: 0.3 }}
+          style={{ scale }}
         >
           <div
             className="flex w-[16rem] items-center justify-center 
@@ -83,14 +89,12 @@ function HeroSection() {
           </div>
         </motion.div>
 
+        {/* Hero Image Section */}
         <motion.div
           className="mt-30 relative hidden h-full w-1/2 overflow-hidden rounded-tl-[200px] 
                      md:block bg-amber-500 dark:bg-gray-900 border-t-3 border-l-3 
                      dark:border-indigo-700 border-white/70"
-          initial={{ scale: 0.9, y: 50, opacity: 0 }}
-          whileInView={{ scale: 1, y: 0, opacity: 1 }}
-          transition={{ duration: 0.3, ease: "easeOut", delay: 0.4 }}
-          viewport={{ once: true, amount: 0.3 }}
+          style={{ scale }}
         >
           <Image
             src="/my_pic.png"
