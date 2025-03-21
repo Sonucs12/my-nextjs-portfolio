@@ -1,6 +1,12 @@
 import ResumeButton from "./common/ResumeButton";
 import "./styles/globals.css";
-// import { Poppins } from "next/font/google";
+import { Mona_Sans } from "next/font/google";
+
+const monaSans = Mona_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "700","900"], 
+
+});
 
 const poppins = Poppins({
   subsets: ["latin"],
