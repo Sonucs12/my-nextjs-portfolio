@@ -1,12 +1,11 @@
 "use client";
 
 import { FaGithub, FaLinkedin, FaWhatsapp } from "react-icons/fa";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 import SocialsIcons from "../common/SocialIcons";
 import { Link } from "react-scroll";
 import { MdRocketLaunch } from "react-icons/md";
 import Image from "next/image";
-import { useRef } from "react";
 
 function HeroSection() {
   const heroicons = [
@@ -21,23 +20,19 @@ function HeroSection() {
     },
   ];
 
-  // Reference for scroll tracking
-  const sectionRef = useRef(null);
-  const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start end", "end start"] });
-
-  const scale = useTransform(scrollY, [0, 300], [1, 0.8]);
-
   return (
-    <section id="home" className="relative overflow-hidden" ref={sectionRef}>
+    <section id="home" className="relative overflow-hidden">
       <div
         className="bg-gradient-to-r from-green-100 via-yellow-100 to-blue-900 
                    dark:bg-gradient-to-r dark:from-gray-900 dark:via-black dark:to-blue-900 
                    flex h-full w-full items-center pl-5 md:pr-0 pr-5"
       >
-        {/* Hero Text Section */}
         <motion.div
           className="z-10 flex-1 space-y-6 md:space-y-8"
-          style={{ scale }}
+          initial={{ scale: 0.9, opacity: 0 }}
+          whileInView={{ scale: 1, opacity: 1 }}
+          transition={{ duration: 0.3, ease: "easeOut", delay: 0.4 }}
+          viewport={{ once: true, amount: 0.3 }}
         >
           <div
             className="flex w-[16rem] items-center justify-center 
@@ -50,7 +45,7 @@ function HeroSection() {
             </span>
           </div>
 
-          <h1 className="text-4xl font-extrabold leading-tight text-gray-900 dark:text-white md:text-5xl lg:text-6xl">
+          <h1 className="text-4xl font-bold leading-tight text-gray-900 dark:text-white md:text-5xl lg:text-6xl">
             Hi, I'm
             <span className="ml-3 bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent">
               Sonu
@@ -88,12 +83,14 @@ function HeroSection() {
           </div>
         </motion.div>
 
-        {/* Hero Image Section */}
         <motion.div
           className="mt-30 relative hidden h-full w-1/2 overflow-hidden rounded-tl-[200px] 
                      md:block bg-amber-500 dark:bg-gray-900 border-t-3 border-l-3 
                      dark:border-indigo-700 border-white/70"
-          style={{ scale }}
+          initial={{ scale: 0.9, y: 50, opacity: 0 }}
+          whileInView={{ scale: 1, y: 0, opacity: 1 }}
+          transition={{ duration: 0.3, ease: "easeOut", delay: 0.4 }}
+          viewport={{ once: true, amount: 0.3 }}
         >
           <Image
             src="/my_pic.png"
