@@ -25,8 +25,7 @@ function HeroSection() {
   const sectionRef = useRef(null);
   const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start end", "end start"] });
 
-  // Scaling effect based on scroll position
-  const scale = useTransform(scrollYProgress, [0, 1], [0.8,1]);
+  const scale = useTransform(scrollY, [0, 300], [1, 0.8]);
 
   return (
     <section id="home" className="relative overflow-hidden" ref={sectionRef}>
