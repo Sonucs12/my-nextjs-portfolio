@@ -1,5 +1,5 @@
 import { FiGithub, FiExternalLink } from "react-icons/fi";
-import Image from "next/image"; // Next.js Image component for optimization
+import Image from "next/image";
 
 const ProjectContainer = ({ project }) => {
   return (

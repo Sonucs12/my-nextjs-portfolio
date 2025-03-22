@@ -1,29 +1,18 @@
-"use client";
-import { useRouter } from "next/navigation";
-import { MdArrowBack } from "react-icons/md";
-
-const BackButton = () => {
+'use client'; 
+import { useRouter } from 'next/navigation';
+import { FaArrowLeft } from 'react-icons/fa'; 
+const GoBackButton = () => {
   const router = useRouter();
-
-  const handleBack = () => {
-    if (window.history.length > 1 && document.referrer !== window.location.href) {
-      router.back();
-    } else {
-      router.push("/");
-    }
-  };
 
   return (
     <button
-      onClick={handleBack}
-      className="flex items-center gap-2 px-4 py-2 font-medium rounded-lg transition-all
-                 bg-gray-200 dark:bg-gray-800 text-gray-800 dark:text-white 
-                 hover:bg-gray-300 dark:hover:bg-gray-700 shadow-md"
+      onClick={() => router.back()}
+      className="flex items-center px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 focus:outline-none"
     >
-      <MdArrowBack className="text-xl" />
-      <span>Go Back</span>
+      <FaArrowLeft className="mr-2" />
+      Go Back
     </button>
   );
 };
 
-export default BackButton;
+export default GoBackButton;

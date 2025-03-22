@@ -13,7 +13,7 @@ function AboutMe({ heading }) {
       path: "/about",
     },
     education: {
-      number: "01",
+      number: "04",
       title: "Education",
       path: "/education",
     },
@@ -42,7 +42,7 @@ function AboutMe({ heading }) {
           <div className="flex gap-8 md:h-[85vh] h-[55vh]">
             {/* About Section */}
             <div className="flex flex-col min-w-[16rem]">
-              <Link href={sections.about.path} className="cursor-pointer">
+              <Link href="/internship" className="cursor-pointer">
                 <AboutSectionCard data={sections.about} />
               </Link>
               <p className="text-gray-800 dark:text-gray-300 text-sm">
@@ -54,7 +54,7 @@ function AboutMe({ heading }) {
 
             {/* Experience Section */}
             <div className="flex flex-col justify-end min-w-[18rem]">
-              <Link href={sections.experience.path} className="cursor-pointer">
+              <Link href="/experience" className="cursor-pointer">
                 <AboutSectionCard data={sections.experience} />
               </Link>
               <p className="font-bold text-gray-900 dark:text-gray-300">
@@ -69,7 +69,7 @@ function AboutMe({ heading }) {
 
             {/* Internship Section */}
             <div className="flex flex-col min-w-[17rem]">
-              <Link href={sections.internship.path} className="cursor-pointer">
+              <Link href="/internship" className="cursor-pointer">
                 <AboutSectionCard data={sections.internship} />
               </Link>
               <p className="font-bold text-gray-900 dark:text-gray-300">
@@ -90,7 +90,7 @@ function AboutMe({ heading }) {
 
             {/* Education Section */}
             <div className="flex flex-col justify-end min-w-[17rem]">
-              <Link href={sections.education.path} className="cursor-pointer">
+              <Link href="/education" className="cursor-pointer">
                 <AboutSectionCard data={sections.education} />
               </Link>
               <p className="font-bold text-gray-900 dark:text-gray-300">

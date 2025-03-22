@@ -1,7 +1,5 @@
 "use client";
-
 import { useState } from "react";
-
 const ContactForm = () => {
   const [formData, setFormData] = useState({
     name: "",
@@ -125,7 +123,7 @@ const ContactForm = () => {
           <textarea
             id="message"
             name="message"
-            rows="4"
+            rows="6"
             value={formData.message}
             onChange={handleChange}
             placeholder={placeholders.message}

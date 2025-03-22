@@ -1,5 +1,4 @@
 "use client";
-
 import GoBackButton from "../common/GoBackButton";
 import HeadingAnimation from "../animations/HeadingAnimation";
 
