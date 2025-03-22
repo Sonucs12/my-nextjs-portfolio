@@ -143,7 +143,7 @@ const SkillDisplay = memo(({ selectedCategory }) => {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         exit={{ opacity: 0, y: -20 }}
-        transition={{ duration: 0.5, ease: "easeOut" }}
+        transition={{ duration: 0.3, ease: "easeOut" }}
         className="md:p-8 p-5 flex flex-wrap justify-center gap-10"
       >
         {selectedSkills.map((skill, idx) => (

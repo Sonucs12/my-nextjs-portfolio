@@ -229,7 +229,7 @@ const ProjectItem = memo(({ project }) => (
     initial={{ opacity: 0, y: 30 }}
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once:true }}
-    transition={{ duration: 1, delay: 0.1 }}
+    transition={{ duration: 0.5, delay: 0.1 }}
     className="px-2"
   >
     <ProjectContainer project={project} />
@@ -293,7 +293,7 @@ function Projects({ heading }) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.5 }}
+            transition={{ duration: 0.3 }}
             className="flex flex-wrap justify-center gap-5"
           >
             {visibleProjects.map((project) => (
