@@ -31,9 +31,9 @@ const ResumeButton = () => {
   };
 
   return (
-    <button
+    <div
       className={`fixed bottom-6 right-3 z-50 bg-gradient-to-r from-blue-600 to-indigo-700 text-white 
-       hover:shadow-xl hover:scale-102 cursor-pointer transition-all duration-300 font-medium flex items-center justify-center
+       hover:shadow-xl hover:scale-102 cursor-pointer transition-all duration-300 font-medium flex items-center justify-center border-2 border-white
       ${
         isMobile
           ? "w-12 h-12 text-xl rounded-full"
@@ -48,7 +48,7 @@ const ResumeButton = () => {
           View Resume <LuFileText className="w-6 h-6" />
         </>
       )}
-    </button>
+    </div>
   );
 };
 
