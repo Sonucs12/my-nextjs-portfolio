@@ -1,16 +1,12 @@
 "use client";
-
-import dynamic from "next/dynamic";
 import ContactForm from "../common/ContactForm";
 import ContactInfo from "../common/ContactInfo";
 import { IoMdMail } from "react-icons/io";
 import { FaMapMarkerAlt } from "react-icons/fa";
 import { MdOutlineMarkEmailRead } from "react-icons/md";
 
-import contactAnimation from "../animations/contact-animation.json";
 import HeadingAnimation from "../animations/HeadingAnimation";
 
-const LottieAnimation = dynamic(() => import("lottie-react"), { ssr: false });
 
 function ContactSection({ heading }) {
   return (
@@ -31,14 +27,7 @@ function ContactSection({ heading }) {
       </HeadingAnimation>
 
       <div className="relative mt-12 flex flex-col items-center justify-center gap-y-10">
-        {/* Animation Section */}
-        <div className="flex justify-center w-full h-full md:w-1/2">
-          <LottieAnimation
-            animationData={contactAnimation}
-            loop={true}
-            className="w-full h-full max-w-lg rounded-full overflow-hidden"
-          />
-        </div>
+        
 
         {/* Contact Form Section */}
         <div className="relative flex flex-col items-center justify-center overflow-hidden py-10 md:pl-6 md:pr-6 px-6 z-20 bg-white/10 dark:bg-black/50 backdrop-blur-lg p-6 rounded-[40px] before:absolute before:inset-0 before:-z-10 before:blur-3xl before:bg-blue-500/20 shadow-2xl shadow-blue-500/50">
