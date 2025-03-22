@@ -41,7 +41,7 @@ export default function HomePage() {
     <>
       <main
         id="home"
-        classNameName="transition-all duration-500 bg-white dark:bg-gray-900"
+        className="transition-all duration-500 bg-white dark:bg-gray-900"
       >
         <Header menuItems={menuItems} logoDetails={logoDetails} />
         <HeroSection />

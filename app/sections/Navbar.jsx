@@ -37,7 +37,7 @@ const Header = ({ menuItems, logoDetails }) => {
   return (
     <header
       className={`rounded-4xl border-1 border-black font-medium 
-      dark:border-gray-100/50 dark:text-white text-gray-900 fixed top-5 
+      dark:border-gray-100/50 dark:text-white text-gray-900 fixed top-4 
       left-1/2 transform -translate-x-1/2 transition-opacity duration-300 w-[85%] 
       flex justify-center items-center flex-col overflow-hidden md:p-2 bg-white/10 
       dark:bg-black/50 backdrop-blur-lg shadow-2xl shadow-blue-500/50 z-80 
