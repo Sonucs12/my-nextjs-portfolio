@@ -13,16 +13,17 @@ const ProjectContainer = ({ project }) => {
         </p>
       </div>
 
-      <div className="w-full rounded-3xl overflow-hidden  shadow-md transition duration-300 hover:shadow-lg">
-        <Image
-          src={project.projectImg}
-          alt={project.projectName}
-          layout="responsive"
-          width={500}
-          height={400}
-          className="w-full h-full object-fill hover:scale-105 transition-transform duration-300"
-        />
-      </div>
+      <div className="w-full rounded-3xl overflow-hidden shadow-md transition duration-300 hover:shadow-lg">
+  <Image
+    src={project.projectImg}
+    alt={project.projectName}
+    width={500}
+    height={400}
+    style={{ width: "100%", height: "auto" }}
+    className="w-full h-full object-fill hover:scale-105 transition-transform duration-300"
+  />
+</div>
+
 
       <div className="flex flex-col gap-2 mt-3">
         <div className="flex justify-between space-x-2">
