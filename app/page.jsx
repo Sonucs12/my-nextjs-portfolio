@@ -1,4 +1,3 @@
-
 import Header from "./sections/Navbar";
 
 import HeroSection from "./sections/HeroSection";
@@ -9,8 +8,6 @@ import AboutMe from "./sections/AboutSection";
 import ServiceSection from "./sections/ServiceSection";
 import Footer from "./sections/Footer";
 import ResumeButton from "./common/ResumeButton";
-
-
 
 const heading = {
   about: { title: "About", subtitle: "Know more about me" },
@@ -42,19 +39,19 @@ const logoDetails = {
 export default function HomePage() {
   return (
     <>
-     
-
-      <main id ="home" className="transition-all duration-500 bg-white dark:bg-gray-900">
+      <main
+        id="home"
+        className="transition-all duration-500 bg-white dark:bg-gray-900"
+      >
         <Header menuItems={menuItems} logoDetails={logoDetails} />
         <HeroSection />
         <AboutMe heading={heading.about} />
         <SkillSection heading={heading.skill} />
         <Projects heading={heading.projects} />
         <ServiceSection />
-         <ContactSection />
-       <Footer />
-     <ResumeButton></ResumeButton>
-      
+        <ContactSection />
+        <Footer />
+        <ResumeButton></ResumeButton>
       </main>
     </>
   );

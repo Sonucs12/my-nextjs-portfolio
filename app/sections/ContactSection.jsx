@@ -7,7 +7,6 @@ import { MdOutlineMarkEmailRead } from "react-icons/md";
 
 import HeadingAnimation from "../animations/HeadingAnimation";
 
-
 function ContactSection({ heading }) {
   return (
     <section
@@ -27,8 +26,6 @@ function ContactSection({ heading }) {
       </HeadingAnimation>
 
       <div className="relative mt-12 flex flex-col items-center justify-center gap-y-10">
-        
-
         {/* Contact Form Section */}
         <div className="relative flex flex-col items-center justify-center overflow-hidden py-10 md:pl-6 md:pr-6 px-6 z-20 bg-white/10 dark:bg-black/50 backdrop-blur-lg p-6 rounded-[40px] before:absolute before:inset-0 before:-z-10 before:blur-3xl before:bg-blue-500/20 shadow-2xl shadow-blue-500/50">
           <h3 className="text-white text-2xl md:text-3xl font-bold mb-3 flex items-center">

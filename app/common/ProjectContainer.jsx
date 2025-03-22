@@ -18,7 +18,7 @@ const ProjectContainer = ({ project }) => {
           src={project.projectImg}
           alt={project.projectName}
           layout="responsive"
-          width={500} 
+          width={500}
           height={400}
           className="w-full h-full object-fill hover:scale-105 transition-transform duration-300"
         />
@@ -51,7 +51,10 @@ const ProjectContainer = ({ project }) => {
               className="flex items-center bg-gray-200 dark:bg-black text-gray-800 dark:text-gray-200 py-1.5 px-3 rounded-lg text-[11px] mr-2 mb-1 shadow-sm transition duration-300 hover:shadow-lg"
             >
               {tech.icon && (
-                <tech.icon className="mr-1 text-xs" style={{ color: tech.color }} />
+                <tech.icon
+                  className="mr-1 text-xs"
+                  style={{ color: tech.color }}
+                />
               )}
               {tech.name}
             </span>

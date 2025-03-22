@@ -1,31 +1,39 @@
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
-import styled from 'styled-components';
+import styled from "styled-components";
 import Image from "next/image";
-const Card = ({data}) => {
+const Card = ({ data }) => {
   return (
     <StyledWrapper>
       <div className="card">
         <div className="top-section">
           <div className="border" />
           <div className="icons">
-            <div className="date">
-              12 june
-            </div>
+            <div className="date">12 june</div>
             <div className="social-media">
-            <div className="flex gap-3">
-            {/* GitHub Icon */}
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer">
-              <FaGithub className="text-[#1b233d] hover:text-white transition duration-300 cursor-pointer text-lg" />
-            </a>
-            {/* View Project Icon */}
-            <FaExternalLinkAlt className="text-[#1b233d] hover:text-white transition duration-300 cursor-pointer text-lg" />
-          </div>
+              <div className="flex gap-3">
+                {/* GitHub Icon */}
+                <a
+                  href="https://github.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <FaGithub className="text-[#1b233d] hover:text-white transition duration-300 cursor-pointer text-lg" />
+                </a>
+                {/* View Project Icon */}
+                <FaExternalLinkAlt className="text-[#1b233d] hover:text-white transition duration-300 cursor-pointer text-lg" />
+              </div>
             </div>
           </div>
           <div className=" flex items-center justify-center h-full w-full">
-          {/* Replace with your Next.js Image */}
-          <Image src="/ats_resume_maker.webp" alt="Project Image" width={400} height={400} className="rounded-md" />
-        </div>
+            {/* Replace with your Next.js Image */}
+            <Image
+              src="/ats_resume_maker.webp"
+              alt="Project Image"
+              width={400}
+              height={400}
+              className="rounded-md"
+            />
+          </div>
         </div>
         <div className="bottom-section">
           <span className="title">project name</span>
@@ -47,7 +55,7 @@ const Card = ({data}) => {
       </div>
     </StyledWrapper>
   );
-}
+};
 
 const StyledWrapper = styled.div`
   .card {
@@ -69,7 +77,11 @@ const StyledWrapper = styled.div`
     border-radius: 15px;
     display: flex;
     flex-direction: column;
-    background: linear-gradient(45deg, rgb(4, 159, 187) 0%, rgb(80, 246, 255) 100%);
+    background: linear-gradient(
+      45deg,
+      rgb(4, 159, 187) 0%,
+      rgb(80, 246, 255) 100%
+    );
     position: relative;
   }
 
@@ -178,7 +190,6 @@ const StyledWrapper = styled.div`
   .card .bottom-section .row .item .regular-text {
     font-size: 9px;
   }
-
-  `;
+`;
 
 export default Card;

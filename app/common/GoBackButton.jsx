@@ -1,6 +1,6 @@
-'use client'; 
-import { useRouter } from 'next/navigation';
-import { FaArrowLeft } from 'react-icons/fa'; 
+"use client";
+import { useRouter } from "next/navigation";
+import { FaArrowLeft } from "react-icons/fa";
 const GoBackButton = () => {
   const router = useRouter();
 

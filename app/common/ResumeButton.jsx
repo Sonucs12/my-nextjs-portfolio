@@ -34,10 +34,20 @@ const ResumeButton = () => {
     <button
       className={`fixed bottom-6 right-3 z-50 bg-gradient-to-r from-blue-600 to-indigo-700 text-white 
        hover:shadow-xl hover:scale-102 cursor-pointer transition-all duration-300 font-medium flex items-center justify-center
-      ${isMobile ? "w-12 h-12 text-xl rounded-full" : "px-5 py-3 rounded-full gap-2"}`}
+      ${
+        isMobile
+          ? "w-12 h-12 text-xl rounded-full"
+          : "px-5 py-3 rounded-full gap-2"
+      }`}
       onClick={handleDownload}
     >
-      {isMobile ? <LuFileText className="w-6 h-6" /> : <>View Resume <LuFileText className="w-6 h-6" /></>}
+      {isMobile ? (
+        <LuFileText className="w-6 h-6" />
+      ) : (
+        <>
+          View Resume <LuFileText className="w-6 h-6" />
+        </>
+      )}
     </button>
   );
 };

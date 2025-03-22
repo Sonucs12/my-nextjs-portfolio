@@ -1,11 +1,13 @@
 "use client";
 
 import { useState, useEffect, useLayoutEffect } from "react";
+import { motion } from "framer-motion";
 import { FaDesktop, FaSun, FaMoon } from "react-icons/fa";
 
 const ThemeSwitcher = () => {
   const [theme, setTheme] = useState("dark");
   const [mounted, setMounted] = useState(false);
+
   useLayoutEffect(() => {
     if (typeof window === "undefined") return;
 
@@ -44,14 +46,28 @@ const ThemeSwitcher = () => {
     theme === "dark" ? FaMoon : theme === "light" ? FaSun : FaDesktop;
 
   return (
-    <button
+    <motion.button
       onClick={toggleTheme}
+      whileTap={{ scale: 0.9 }}
+      transition={{ type: "spring", stiffness: 300, damping: 15 }}
       className="flex items-center justify-center p-1.5 rounded-full text-gray-950 dark:text-white 
                  bg-gray-300 dark:bg-gray-800 border-2 border-gray-400 dark:border-gray-500 
                  transition-all duration-400 cursor-pointer"
     >
-      {mounted ? <Icon className="w-4 h-4" /> : <div className="w-4 h-4" />}
-    </button>
+      {mounted ? (
+        <motion.div
+          key={theme}
+          initial={{ opacity: 0, y: -10 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: 10 }}
+          transition={{ type: "spring", stiffness: 200, damping: 10 }}
+        >
+          <Icon className="w-4 h-4" />
+        </motion.div>
+      ) : (
+        <div className="w-4 h-4" />
+      )}
+    </motion.button>
   );
 };
 

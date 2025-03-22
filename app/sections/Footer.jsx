@@ -11,7 +11,10 @@ const Footer = () => {
         <Link href="https://github.com/Sonucs12" target="_blank">
           <FaGithub className="text-2xl hover:text-white transition duration-300" />
         </Link>
-        <Link href="https://www.linkedin.com/in/sonu-kumar-15b6b3239/" target="_blank">
+        <Link
+          href="https://www.linkedin.com/in/sonu-kumar-15b6b3239/"
+          target="_blank"
+        >
           <FaLinkedin className="text-2xl hover:text-blue-400 transition duration-300" />
         </Link>
       </div>

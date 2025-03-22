@@ -42,7 +42,7 @@ function AboutMe({ heading }) {
           <div className="flex gap-8 md:h-[85vh] h-[55vh]">
             {/* About Section */}
             <div className="flex flex-col min-w-[16rem]">
-              <Link href="/internship" className="cursor-pointer">
+              <Link href="/about" className="cursor-pointer">
                 <AboutSectionCard data={sections.about} />
               </Link>
               <p className="text-gray-800 dark:text-gray-300 text-sm">

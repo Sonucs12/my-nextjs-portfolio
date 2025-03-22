@@ -16,7 +16,7 @@ export default function SkillCircle({ name, icon, percentage, color }) {
 
     const updateSize = () => setRadius(window.innerWidth > 768 ? 50 : 40);
     updateSize();
-    
+
     window.addEventListener("resize", updateSize);
     return () => window.removeEventListener("resize", updateSize);
   }, []);

@@ -318,8 +318,6 @@ function Projects({ heading }) {
           </button>
         </div>
       )}
-
-    
     </section>
   );
 }

@@ -47,7 +47,6 @@ const Header = ({ menuItems, logoDetails }) => {
         <ScrollLink
           to={logoDetails.to}
           smooth={true}
-        
           duration={500}
           className="inline-flex items-center space-x-2 cursor-pointer"
         >
@@ -85,14 +84,20 @@ const Header = ({ menuItems, logoDetails }) => {
           onClick={() => setIsOpen(!isOpen)}
           className="md:hidden ml-2 text-xl"
         >
-          {isOpen ? <FaTimes className="w-5 h-5" /> : <FaBars className="w-5 h-5" />}
+          {isOpen ? (
+            <FaTimes className="w-5 h-5" />
+          ) : (
+            <FaBars className="w-5 h-5" />
+          )}
         </button>
       </div>
 
       {/* Mobile Menu */}
       <nav
         className={`md:hidden text-center transition-all duration-500 ${
-          isOpen ? "max-h-screen opacity-100 py-4" : "max-h-0 opacity-0 overflow-hidden"
+          isOpen
+            ? "max-h-screen opacity-100 py-4"
+            : "max-h-0 opacity-0 overflow-hidden"
         }`}
       >
         {menuItems.map((item, index) => (
