@@ -27,8 +27,9 @@ export const metadata = {
     icon: "/logoicon.png",
   },
   other: {
-    "google-site-verification": "vgldZ4v51akrfVvhvwL0MjArvIvQv02lA_ZmxPePIcY",
+    "google-site-verification": "vkQzM28LhTGJ-Vjxn2O87-NRM254jzK0EEtV41ljVHw",
   },
+
   openGraph: {
     title: "Sonu Kumar - Web Developer Portfolio",
     description:
