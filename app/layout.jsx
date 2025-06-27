@@ -4,10 +4,11 @@ import { Mona_Sans } from "next/font/google";
 
 const monaSans = Mona_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "700","900"], 
-
+  weight: ["400", "500", "700", "900"],
 });
 
+const ogImageUrl =
+  "https://readmecodegen.vercel.app/api/og-generator?title=Sonu+Portfolio&subtitle=Frontend+web+developer&author=sonu&logoUrl=https%3A%2F%2Fsonu-portfolio-webdev.vercel.app%2Flogoicon.png&template=corporateGradient&format=png";
 
 export const metadata = {
   title: "Sonu Kumar - Web Developer | Portfolio",
@@ -16,7 +17,7 @@ export const metadata = {
   keywords:
     "Front-End Developer, React Developer, Next.js Developer, Tailwind CSS, JavaScript Developer, Web Developer, UI Developer, Modern Web Design, Responsive Design, Frontend Engineer, Hire Front-End Developer",
   authors: [
-    { name: "Your Name", url: "https://sonu-portfolio-webdev.vercel.app/" },
+    { name: "sonu Name", url: "https://sonu-portfolio-webdev.vercel.app/" },
   ],
   robots: "index, follow",
   alternates: {
@@ -24,6 +25,9 @@ export const metadata = {
   },
   icons: {
     icon: "/logoicon.png",
+  },
+  other: {
+    "google-site-verification": "vgldZ4v51akrfVvhvwL0MjArvIvQv02lA_ZmxPePIcY",
   },
   openGraph: {
     title: "Sonu Kumar - Web Developer Portfolio",
@@ -33,7 +37,7 @@ export const metadata = {
     siteName: "Your Portfolio",
     images: [
       {
-        url: "https://sonu-portfolio-webdev.vercel.app/og-image.jpg",
+        url: ogImageUrl,
         width: 1200,
         height: 630,
         alt: "Sonu Kumar - Web Developer Portfolio",
@@ -46,7 +50,7 @@ export const metadata = {
     title: "Sonu Kumar - Web Developer Portfolio",
     description:
       "Frontend Developer skilled in Next.js, React, and Tailwind CSS. Available for job opportunities.",
-    images: ["https://sonu-portfolio-webdev.vercel.app/twitter-image.jpg"],
+    images: [ogImageUrl],
   },
 };
 
@@ -55,7 +59,8 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body>
         <ResumeButton></ResumeButton>
-        {children}</body>
+        {children}
+      </body>
     </html>
   );
 }

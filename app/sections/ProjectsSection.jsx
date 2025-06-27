@@ -18,7 +18,7 @@ import SectionHeader from "../common/SectionHeader";
 import { motion, AnimatePresence } from "motion/react";
 
 import HeadingAnimation from "../animations/HeadingAnimation";
-import Card from "../common/projectsCards";
+
 
 const techIcons = {
   HTML: SiHtml5,
